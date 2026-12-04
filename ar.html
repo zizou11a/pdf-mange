@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>دمج ملفات PDF أونلاين مجاناً – سريع وآمن وبدون رفع</title>
+<meta name="description" content="ادمج عدة ملفات PDF في ملف واحد خلال ثوانٍ. اسحب ورتّب وحمّل مباشرة من متصفحك، وملفاتك لا تغادر جهازك. تنزيلان مجانيان بدون تسجيل.">
+<link rel="canonical" href="https://YOURNAME.github.io/pdf-merger/ar">
+<link rel="alternate" hreflang="ar" href="https://YOURNAME.github.io/pdf-merger/ar">
+<link rel="alternate" hreflang="en" href="https://YOURNAME.github.io/pdf-merger/">
+<link rel="alternate" hreflang="x-default" href="https://YOURNAME.github.io/pdf-merger/">
+<meta name="theme-color" content="#4c1d95">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234c1d95'/%3E%3Cpath d='M9 8h9l5 5v11H9z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="دمج ملفات PDF أونلاين مجاناً – سريع وآمن وبدون رفع">
+<meta property="og:description" content="ادمج عدة ملفات PDF في ملف واحد خلال ثوانٍ. اسحب ورتّب وحمّل مباشرة من متصفحك، وملفاتك لا تغادر جهازك. تنزيلان مجانيان بدون تسجيل.">
+<meta property="og:url" content="https://YOURNAME.github.io/pdf-merger/ar">
+<meta property="og:image" content="https://YOURNAME.github.io/pdf-merger/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="دمج ملفات PDF أونلاين مجاناً – سريع وآمن وبدون رفع">
+<meta name="twitter:description" content="ادمج عدة ملفات PDF في ملف واحد خلال ثوانٍ. اسحب ورتّب وحمّل مباشرة من متصفحك، وملفاتك لا تغادر جهازك. تنزيلان مجانيان بدون تسجيل.">
+<meta name="twitter:image" content="https://YOURNAME.github.io/pdf-merger/og-image.png">
+<style>:root{--bg:#fff;--soft:#f5f3ff;--ink:#1a1030;--mute:#5b5273;--line:#e4defa;--deep:#3b0764;--accent:#4c1d95;--on-accent:#fff;--warn:#b42318;--warn-bg:#fef3f2;--ok:#15803d;--r:16px;--font:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Arabic","Noto Sans",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--font)}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0;border-bottom:1px solid var(--line);margin-bottom:8px}
+.logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:1.1rem;letter-spacing:-.02em;text-decoration:none;color:var(--deep)}
+.logo svg{width:28px;height:28px;flex:none}
+#status{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--soft);color:var(--deep);border-radius:99px;padding:6px 14px;font:inherit;font-size:.85rem;font-weight:600;white-space:nowrap;cursor:pointer}
+#status::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent)}
+#status[data-tone=empty]{background:var(--warn-bg);border-color:var(--warn);color:var(--warn)}
+#status[data-tone=empty]::before{background:var(--warn)}
+#status[data-tone=pro]{cursor:default;background:var(--deep);border-color:var(--deep);color:#fff}
+#status[data-tone=pro]::before{background:#c4b5fd}
+h1{text-align:center;font-size:clamp(2rem,6.5vw,3.1rem);line-height:1.08;letter-spacing:-.035em;font-weight:800;color:var(--deep);margin:.7em 0 .3em}
+.lead{color:var(--mute);font-size:1.08rem;max-width:52ch;margin:0 auto 1rem;text-align:center}
+.steps{display:flex;gap:8px;list-style:none;padding:0;margin:0 0 16px}
+.steps li{flex:1 1 0;min-width:0;border-top:4px solid var(--line);padding-top:8px;font-size:clamp(.72rem,3.1vw,.9rem);font-weight:600;color:var(--mute);white-space:nowrap}
+#tool[data-step="1"] .steps li:nth-child(1),#tool[data-step="2"] .steps li:nth-child(-n+2),#tool[data-step="3"] .steps li{border-color:var(--accent);color:var(--deep)}
+#errors{background:var(--warn-bg);color:var(--warn);border-radius:12px;padding:10px 14px;margin:0 0 14px;font-size:.92rem}
+#errors p{margin:2px 0}
+#drop{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;padding:34px 20px;border:2px dashed var(--accent);border-radius:var(--r);background:var(--soft);cursor:pointer;margin-bottom:18px;transition:background .15s,border-color .15s}
+#drop.over{background:#ede9fe;border-color:var(--deep)}
+#drop .pdf{width:56px;height:56px;margin-bottom:4px}
+#drop strong{font-size:1.15rem;color:var(--deep)}
+#drop .hint{color:var(--mute);font-size:.88rem}
+#drop .btn{margin:8px 0 2px}
+#input{position:absolute;opacity:0;pointer-events:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:12px;padding:14px 26px;font:inherit;font-weight:700;background:var(--accent);color:var(--on-accent);cursor:pointer;box-shadow:0 8px 20px -8px var(--deep);transition:background .15s}
+.btn:hover:not(:disabled){background:var(--deep)}
+.btn:disabled{background:#7a6c9a;box-shadow:none;cursor:not-allowed}
+.btn.ghost{background:#fff;color:var(--deep);border:1.5px solid var(--accent);box-shadow:none;font-weight:600;padding:11px 20px}
+.btn.ghost:hover{background:var(--soft)}
+#list{list-style:none;margin:0;padding:6px 0 0;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.file{position:relative;display:flex;flex-direction:column;gap:2px;padding:10px;border:1.5px solid var(--line);border-radius:14px;background:#fff;cursor:grab;transition:border-color .15s,box-shadow .15s}
+.file:hover{border-color:var(--accent);box-shadow:0 8px 20px -10px var(--deep)}
+.thumb{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;height:104px;border-radius:10px;background:var(--soft);margin-bottom:6px}
+.thumb .ext{background:var(--accent);color:#fff;font-weight:800;font-size:.8rem;padding:3px 10px;border-radius:6px}
+.thumb .pg{color:var(--mute);font-size:.8rem;font-weight:600}
+.thumb .num{position:absolute;top:6px;inset-inline-start:6px;width:24px;height:24px;border-radius:50%;background:var(--deep);color:#fff;display:grid;place-items:center;font-size:.78rem;font-weight:700}
+.name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--deep);font-size:.92rem}
+.size{color:var(--mute);font-size:.8rem}
+.ctl{display:flex;gap:6px;margin-top:6px}
+.ctl .icon{flex:1}
+.icon{height:34px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--deep);font-size:.95rem;cursor:pointer}
+.icon:hover:not(:disabled){background:var(--soft)}
+.icon:disabled{opacity:.3;cursor:default}
+.bar-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:10px;padding:0 4px}
+#summary{color:var(--mute);font-size:.9rem;font-weight:500}
+.actions{display:flex}
+#merge{width:100%;padding:16px 26px;font-size:1.05rem}
+#progress{height:8px;background:var(--line);border-radius:9px;overflow:hidden;margin-top:14px}
+#bar{height:100%;background:var(--accent);width:0;transition:width .15s}
+#done{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:6px 14px;margin-top:16px;padding:16px 18px;background:var(--soft);border:1px solid var(--line);border-radius:var(--r)}
+#done[hidden]{display:none}
+#done .tick{width:40px;height:40px;border-radius:50%;background:var(--ok);color:#fff;display:grid;place-items:center;font-size:1.2rem;font-weight:800}
+#done-text{margin:0;font-weight:600;color:var(--deep);line-height:1.4}
+#done-text small{display:block;font-weight:400;color:var(--mute);font-size:.88rem}
+section.block{padding:44px 0 0}
+h2{font-size:1.5rem;letter-spacing:-.02em;color:var(--deep);margin:0 0 .6em}
+h3{font-size:1.05rem;margin:1.1em 0 .15em;color:var(--accent)}
+section.block p{color:var(--mute);margin:.2em 0}
+details{border-top:1px solid var(--line);padding:13px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{font-weight:600;cursor:pointer;color:var(--deep)}
+details p{margin:.5em 0 0}
+footer{margin:52px 0 32px;color:var(--mute);font-size:.88rem}
+dialog{border:0;border-radius:20px;padding:0;max-width:640px;width:calc(100% - 24px);background:#fff;color:var(--ink);box-shadow:0 28px 90px rgba(59,7,100,.4)}
+dialog::backdrop{background:rgba(26,16,48,.62)}
+.dlg{padding:26px}
+.dlg h2{margin-bottom:.15em}
+.dlg>p{color:var(--mute);margin:0 0 20px}
+#close{float:inline-end;margin:-8px 0 0 0}
+#plans{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.plan{position:relative;display:flex;flex-direction:column;gap:2px;text-align:start;padding:16px;border:1.5px solid var(--line);border-radius:14px;background:#fff;color:var(--ink);font:inherit;cursor:pointer}
+.plan:hover{border-color:var(--accent);background:var(--soft)}
+.plan strong{color:var(--deep)}
+.plan.best{border:2px solid var(--accent);padding:15px;background:var(--soft)}
+.badge{position:absolute;top:-11px;inset-inline-end:12px;background:var(--deep);color:#fff;font-size:.75rem;font-weight:700;padding:2px 11px;border-radius:99px}
+.price{font-size:1.8rem;font-weight:800;letter-spacing:-.02em;color:var(--deep)}
+.per{color:var(--mute);font-size:.85rem}
+#license-form{display:flex;gap:8px;margin-top:20px}
+#license{flex:1;min-width:0;padding:11px 13px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);font:inherit}
+#license-form .btn{padding:11px 20px}
+#license-msg{color:var(--warn);font-size:.88rem;min-height:1.3em;margin:6px 0 0}
+.perks{color:var(--mute);font-size:.88rem;margin:18px 0 0}
+@media(min-width:560px){#merge{width:auto;min-width:260px}}
+@media(max-width:559px){#done{grid-template-columns:auto 1fr}#done .btn{grid-column:1/-1;width:100%}}
+@media(max-width:480px){#plans{grid-template-columns:1fr}#status{font-size:.8rem;padding:6px 12px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.chips{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 26px}
+.chips li{background:var(--soft);color:var(--deep);border-radius:99px;padding:5px 13px;font-size:.82rem;font-weight:600}
+#tool{background:#fff;border:1px solid var(--line);border-radius:22px;padding:18px;box-shadow:0 24px 60px -34px var(--deep)}
+#drop{background:var(--soft);padding:40px 20px;margin-bottom:0}
+#tool:not([data-step="1"]) #drop{padding:16px;flex-direction:row;justify-content:center;flex-wrap:wrap}
+#tool:not([data-step="1"]) #drop .pdf,#tool:not([data-step="1"]) #drop .hint{display:none}
+#tool:not([data-step="1"]) #drop strong{font-size:1rem}
+#tool:not([data-step="1"]) #drop .btn{margin:0;padding:10px 18px}
+#files{border:0;padding:0;margin:0}
+#merge{margin-top:16px}
+@media(min-width:640px){#list{grid-template-columns:repeat(3,1fr)}#tool{padding:24px}}
+
+footer nav{display:flex;flex-wrap:wrap;gap:6px 18px;margin-bottom:10px}footer nav a{color:var(--accent);text-decoration:none;font-weight:600}footer nav a:hover{text-decoration:underline}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PDF Merger","url":"https://YOURNAME.github.io/pdf-merger/ar","applicationCategory":"BusinessApplication","operatingSystem":"Any (web browser)","inLanguage":"ar","description":"ادمج عدة ملفات PDF في ملف واحد خلال ثوانٍ. اسحب ورتّب وحمّل مباشرة من متصفحك، وملفاتك لا تغادر جهازك. تنزيلان مجانيان بدون تسجيل.","offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"10 Days","price":"2.99","priceCurrency":"USD"},{"@type":"Offer","name":"1 Month","price":"4.99","priceCurrency":"USD"},{"@type":"Offer","name":"6 Months","price":"19.99","priceCurrency":"USD"},{"@type":"Offer","name":"1 Year","price":"29.99","priceCurrency":"USD"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"كيف أدمج ملفات PDF؟","acceptedAnswer":{"@type":"Answer","text":"ضع ملفاتك في منطقة الرفع، رتّبها بالسحب، ثم اضغط Merge & download. يُحفظ الملف المدمج على جهازك."}},{"@type":"Question","name":"هل تُرفع ملفاتي إلى خادم؟","acceptedAnswer":{"@type":"Answer","text":"لا. يتم الدمج بالكامل داخل متصفحك، فلا تغادر مستنداتك جهازك."}},{"@type":"Question","name":"هل الأداة مجانية؟","acceptedAnswer":{"@type":"Answer","text":"لديك تنزيلان مجانيان. بعدهما يمكنك اختيار باقة 10 أيام أو شهر أو 6 أشهر أو سنة للدمج غير المحدود."}},{"@type":"Question","name":"هل يوجد حد لحجم الملف أو عدده؟","acceptedAnswer":{"@type":"Answer","text":"يصل حجم الملف الواحد إلى 50 ميغابايت، ويمكنك دمج حتى 30 ملفاً دفعة واحدة. الملفات المحمية بكلمة مرور يجب فك حمايتها أولاً."}},{"@type":"Question","name":"هل تعمل الأداة على الجوال؟","acceptedAnswer":{"@type":"Answer","text":"نعم، تعمل على الآيفون والأندرويد من المتصفح مباشرة دون تثبيت أي تطبيق."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"PDF Merger","item":"https://YOURNAME.github.io/pdf-merger/ar"}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="logo" href="ar.html"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#4c1d95"/><path d="M9 7h9l5 5v13H9z" fill="#fff"/><path d="M18 7v5h5" fill="#c4b5fd"/></svg>PDF Merger</a>
+    <button id="status" type="button" aria-live="polite" dir="ltr" lang="en"></button>
+  </header>
+
+  <main>
+    <h1>دمج ملفات PDF أونلاين</h1>
+    <p class="lead">اجمع عدة ملفات PDF في ملف واحد. كل شيء يتم داخل متصفحك، فتبقى ملفاتك على جهازك.</p>
+    <ul class="chips"><li>🔒 خصوصية: بلا رفع للملفات</li><li>⚡ دمج فوري</li><li>✓ بدون تسجيل</li></ul>
+
+    <div id="tool" data-step="1" dir="ltr" lang="en">
+      <ol class="steps"><li>Upload PDFs</li><li>Reorder</li><li>Merge &amp; download</li></ol>
+      <div id="errors" role="alert" hidden></div>
+      <label id="drop" tabindex="0" for="input">
+        <svg class="pdf" width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><path d="M12 4h22l12 12v34a2 2 0 0 1-2 2H12a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z" fill="#fff" stroke="#4c1d95" stroke-width="2"/><path d="M34 4v12h12" fill="#ddd6fe" stroke="#4c1d95" stroke-width="2" stroke-linejoin="round"/><rect x="4" y="28" width="30" height="15" rx="3" fill="#4c1d95"/><text x="19" y="39.5" font-family="system-ui,sans-serif" font-size="10.5" font-weight="800" fill="#fff" text-anchor="middle">PDF</text></svg>
+        <strong>Drag &amp; drop PDF files here</strong>
+        <span class="btn">Select PDF files</span>
+        <span class="hint">Up to 30 files · Max 50 MB each</span>
+        <input id="input" type="file" accept="application/pdf,.pdf" multiple>
+      </label>
+      <div id="files" hidden>
+        <ul id="list" aria-label="Files to merge. Drag to reorder."></ul>
+        <div class="bar-row"><span id="summary"></span><button id="clear" class="btn ghost" type="button" hidden>Clear all</button></div>
+      </div>
+      <div class="actions"><button id="merge" class="btn" type="button" disabled>Merge &amp; download</button></div>
+      <div id="progress" hidden role="progressbar" aria-label="Merge &amp; download"><div id="bar"></div></div>
+      <div id="done" hidden>
+        <span class="tick" aria-hidden="true">✓</span>
+        <p id="done-text" role="status"></p>
+        <button id="again" class="btn ghost" type="button">Download again</button>
+      </div>
+    </div>
+
+    <section class="block"><h2>كيف تدمج ملفات PDF في ملف واحد؟</h2>
+<h3>1. أضف ملفاتك</h3><p>اسحب ملفات PDF إلى الصفحة أو اخترها من جهازك. يظهر عدد صفحات كل ملف فوراً.</p>
+<h3>2. رتّبها كما تريد</h3><p>اسحب الملفات إلى مكانها أو استخدم أزرار الأسهم، واحذف أي ملف لا تحتاجه.</p>
+<h3>3. ادمج وحمّل</h3><p>اضغط زر <strong dir="ltr">Merge &amp; download</strong> ليُنشأ الملف المدمج فوراً، دون رفع ودون انتظار في طابور.</p>
+<p>تجد أيضاً شرحاً بالإنجليزية لـ <a href="merge-pdf-on-iphone.html">الدمج على الآيفون</a> و<a href="merge-pdf-without-uploading.html">الدمج دون رفع الملفات</a>.</p></section>
+
+    <section class="block" id="faq">
+      <h2>الأسئلة الشائعة</h2>
+      <details><summary>كيف أدمج ملفات PDF؟</summary><p>ضع ملفاتك في منطقة الرفع، رتّبها بالسحب، ثم اضغط Merge &amp; download. يُحفظ الملف المدمج على جهازك.</p></details>
+      <details><summary>هل تُرفع ملفاتي إلى خادم؟</summary><p>لا. يتم الدمج بالكامل داخل متصفحك، فلا تغادر مستنداتك جهازك.</p></details>
+      <details><summary>هل الأداة مجانية؟</summary><p>لديك تنزيلان مجانيان. بعدهما يمكنك اختيار باقة 10 أيام أو شهر أو 6 أشهر أو سنة للدمج غير المحدود.</p></details>
+      <details><summary>هل يوجد حد لحجم الملف أو عدده؟</summary><p>يصل حجم الملف الواحد إلى 50 ميغابايت، ويمكنك دمج حتى 30 ملفاً دفعة واحدة. الملفات المحمية بكلمة مرور يجب فك حمايتها أولاً.</p></details>
+      <details><summary>هل تعمل الأداة على الجوال؟</summary><p>نعم، تعمل على الآيفون والأندرويد من المتصفح مباشرة دون تثبيت أي تطبيق.</p></details>
+    </section>
+  </main>
+
+  <footer>
+    <nav aria-label="روابط الموقع"><a href="./">Merge PDF</a><a href="merge-pdf-on-iphone.html">Merge PDF on iPhone</a><a href="merge-pdf-without-uploading.html">Merge without uploading</a><a href="ar.html" aria-current=page>العربية</a></nav>
+    © 2026 imgvo.com · PDF Merger
+  </footer>
+</div>
+
+<dialog id="upgrade" aria-labelledby="up-title" dir="ltr" lang="en">
+  <div class="dlg">
+    <button id="close" class="icon" type="button" aria-label="Close" style="width:38px">✕</button>
+    <h2 id="up-title">You&#x27;ve used your 2 free downloads</h2>
+    <p>Choose a plan for unlimited merges.</p>
+    <div id="plans"></div>
+    <p class="perks">Every plan includes unlimited merges, larger batches and priority updates.</p>
+    <form id="license-form">
+      <input id="license" placeholder="Already paid? Enter your license key" autocomplete="off" aria-label="Already paid? Enter your license key">
+      <button class="btn" type="submit">Activate</button>
+    </form>
+    <p id="license-msg" role="alert"></p>
+  </div>
+</dialog>
+<script>window.T={"free1":"1 free download remaining","freeN":"{n} free downloads remaining","pro":"Unlimited merges","proUntil":"Unlimited merges until {d}","merge":"Merge & download","addOne":"Add one more PDF to merge","page":"{p} page","pages":"{p} pages","sumOne":"1 file · {p} pages total","sumMany":"{n} files · {p} pages total","complete":"Merge complete","detail":"{n} files · {p} pages · {s}","move1":"Move earlier","move2":"Move later","remove":"Remove {f}","arrows":["←","→"],"plans":{"d10":"10 Days","m1":"1 Month","m6":"6 Months","y1":"1 Year"},"perMonth":"${x} / month","oneTime":"One-time, no renewal","best":"Best value","lic":{"empty":"Enter your license key.","invalid":"This key is not valid or has expired.","verify":"Could not verify the key. Try again."},"err":{"engine":"Could not load the PDF engine. Check your connection and try again.","limit":"Limit is {n} files.","notPdf":"{f}: not a PDF file.","tooBig":"{f}: larger than {s}.","unreadable":"{f}: can't be read. It may be corrupted or password-protected.","mergeFailed":"Merge failed: {m}. Remove the file that caused it and try again.","unknown":"unknown error"}};</script>
+<script type="module">
+// billing.js: the ONLY file you edit to connect payments.
+// Static hosting (e.g. GitHub Pages) has no server, so the flow is:
+//   1. Plan button -> hosted checkout (Stripe Payment Link, Lemon Squeezy, Paddle, etc.)
+//   2. After payment, the provider (via webhook + a small serverless function) issues a license key.
+//   3. The customer pastes the key in the upgrade modal -> activateLicense(key)
+//   4. getEntitlement() asks VERIFY_URL whether the key is valid and when it expires.
+
+const VERIFY_URL = ''; // e.g. 'https://api.example.com/verify'  (POST {key} -> {active:boolean, until:ISO-date})
+
+const PLANS = [
+  { id: 'd10', name: '10 Days',  price: 2.99,  days: 10,  checkoutUrl: '' },
+  { id: 'm1',  name: '1 Month', price: 4.99,  days: 30,  checkoutUrl: '' },
+  { id: 'm6',  name: '6 Months', price: 19.99, days: 182, checkoutUrl: '' },
+  { id: 'y1',  name: '1 Year',  price: 29.99, days: 365, checkoutUrl: '', best: true },
+];
+
+const LS = 'pm_license';
+const read = () => { try { return JSON.parse(localStorage.getItem(LS)); } catch { return null; } };
+const write = v => { try { localStorage.setItem(LS, JSON.stringify(v)); } catch {} };
+
+function startCheckout(planId) {
+  const plan = PLANS.find(p => p.id === planId);
+  if (!plan?.checkoutUrl) { alert('Checkout is not connected yet. Add checkoutUrl in billing.js.'); return; }
+  location.href = plan.checkoutUrl;
+}
+
+async function activateLicense(key) {
+  key = key.trim();
+  if (!key) return { ok: false, error: 'empty' };
+  const ent = await verify(key);
+  if (!ent.active) return { ok: false, error: 'invalid' };
+  write({ key, until: ent.until, checked: Date.now() });
+  return { ok: true, until: ent.until };
+}
+
+async function getEntitlement() {
+  const lic = read();
+  if (!lic) return { active: false };
+  const fresh = Date.now() - lic.checked < 6 * 3600e3; // re-verify every 6h
+  if (fresh || !VERIFY_URL) return { active: new Date(lic.until) > new Date(), until: lic.until };
+  const ent = await verify(lic.key).catch(() => ({ active: new Date(lic.until) > new Date(), until: lic.until }));
+  write({ ...lic, until: ent.until, checked: Date.now() });
+  return ent;
+}
+
+async function verify(key) {
+  if (!VERIFY_URL) return { active: false }; // no backend wired: keys never validate
+  const r = await fetch(VERIFY_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ key }) });
+  if (!r.ok) throw new Error('verify failed');
+  return r.json();
+}
+
+
+const T = window.T; // UI strings for the current page language (see pages.py)
+const fmt = (s, v = {}) => s.replace(/\{(\w+)\}/g, (_, k) => v[k]);
+const FREE_LIMIT = 2, MAX_FILE = 50 * 1024 * 1024, MAX_FILES = 30;
+const $ = s => document.querySelector(s);
+const el = (t, c, txt) => { const e = document.createElement(t); if (c) e.className = c; if (txt != null) e.textContent = txt; return e; };
+const state = { files: [], busy: false, result: null, ent: { active: false } };
+
+// PDF engine loads on first use, so the page paints instantly.
+let libP;
+const loadLib = () => libP ||= new Promise((res, rej) => {
+  const s = document.createElement('script');
+  s.src = 'https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js';
+  s.onload = () => res(window.PDFLib);
+  s.onerror = () => { libP = null; rej(new Error(T.err.engine)); };
+  document.head.append(s);
+});
+
+// Free-download counter: kept in localStorage AND a cookie; the higher value wins.
+const KEY = 'pm_used';
+const readUsed = () => {
+  let a = 0; try { a = +localStorage.getItem(KEY) || 0; } catch {}
+  let m = null; try { m = document.cookie.match(/(?:^|; )pm_used=(\d+)/); } catch {}
+  return Math.max(a, m ? +m[1] : 0);
+};
+const writeUsed = n => {
+  try { localStorage.setItem(KEY, n); } catch {}
+  try { document.cookie = `pm_used=${n}; max-age=31536000; path=/; SameSite=Lax`; } catch {}
+};
+const remaining = () => Math.max(0, FREE_LIMIT - readUsed());
+
+const fmtSize = b => b > 1048576 ? (b / 1048576).toFixed(1) + ' MB' : Math.max(1, Math.round(b / 1024)) + ' KB';
+
+function renderStatus() {
+  const s = $('#status');
+  if (state.ent.active) {
+    s.textContent = state.ent.until ? fmt(T.proUntil, { d: new Date(state.ent.until).toLocaleDateString('en') }) : T.pro;
+    s.dataset.tone = 'pro';
+  } else {
+    const r = remaining();
+    s.textContent = r === 1 ? T.free1 : fmt(T.freeN, { n: r });
+    s.dataset.tone = r ? 'free' : 'empty';
+  }
+}
+
+function showErrors(list) {
+  const box = $('#errors'); box.replaceChildren();
+  box.hidden = !list.length;
+  list.forEach(m => box.append(el('p', '', m)));
+}
+
+function render() {
+  const ul = $('#list'); ul.replaceChildren();
+  state.files.forEach((f, i) => {
+    const li = el('li', 'file'); li.draggable = true; li.dataset.i = i;
+    const thumb = el('div', 'thumb');
+    thumb.append(el('span', 'num', i + 1), el('span', 'ext', 'PDF'), el('span', 'pg', fmt(f.pages === 1 ? T.page : T.pages, { p: f.pages })));
+    const btn = (label, txt, fn, dis) => { const b = el('button', 'icon', txt); b.type = 'button'; b.ariaLabel = label; b.disabled = !!dis; b.onclick = fn; return b; };
+    const ctl = el('div', 'ctl');
+    ctl.append(btn(T.move1, T.arrows[0], () => move(i, i - 1), i === 0),
+      btn(T.move2, T.arrows[1], () => move(i, i + 1), i === state.files.length - 1),
+      btn(fmt(T.remove, { f: f.name }), '✕', () => { state.files.splice(i, 1); reset(); }));
+    li.append(thumb, el('strong', 'name', f.name), el('span', 'size', fmtSize(f.size)), ctl);
+    ul.append(li);
+  });
+  const n = state.files.length, pages = state.files.reduce((a, f) => a + f.pages, 0);
+  $('#tool').dataset.step = n ? (n > 1 ? 3 : 2) : 1;
+  $('#summary').textContent = n ? fmt(n === 1 ? T.sumOne : T.sumMany, { n, p: pages }) : '';
+  $('#merge').disabled = state.busy || n < 2;
+  $('#merge').textContent = n < 2 && n ? T.addOne : T.merge;
+  $('#clear').hidden = !n;
+  $('#files').hidden = !n;
+}
+
+function reset() { state.result = null; $('#done').hidden = true; render(); }
+function move(a, b) { const [x] = state.files.splice(a, 1); state.files.splice(b, 0, x); reset(); }
+
+async function addFiles(fileList) {
+  const errs = []; const incoming = [...fileList];
+  let PDFLib;
+  try { PDFLib = await loadLib(); } catch (e) { return showErrors([e.message]); }
+  await Promise.all(incoming.map(async file => {
+    if (state.files.length >= MAX_FILES) return errs.push(fmt(T.err.limit, { n: MAX_FILES }));
+    if (!/\.pdf$/i.test(file.name) && file.type !== 'application/pdf') return errs.push(fmt(T.err.notPdf, { f: file.name }));
+    if (file.size > MAX_FILE) return errs.push(fmt(T.err.tooBig, { f: file.name, s: fmtSize(MAX_FILE) }));
+    try {
+      const buf = await file.arrayBuffer();
+      if (new TextDecoder().decode(buf.slice(0, 1024)).indexOf('%PDF') < 0) throw 0;
+      const doc = await PDFLib.PDFDocument.load(buf, { updateMetadata: false });
+      state.files.push({ name: file.name, size: file.size, buf, pages: doc.getPageCount() });
+    } catch {
+      errs.push(fmt(T.err.unreadable, { f: file.name }));
+    }
+  }));
+  showErrors([...new Set(errs)]); reset();
+}
+
+function download(bytes) {
+  const url = URL.createObjectURL(new Blob([bytes], { type: 'application/pdf' }));
+  const a = el('a'); a.href = url; a.download = 'merged.pdf'; document.body.append(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 60000);
+}
+
+async function merge() {
+  if (state.busy || state.files.length < 2) return;
+  if (!state.ent.active && remaining() === 0) return openUpgrade();
+  state.busy = true; render(); showErrors([]);
+  const bar = $('#bar'), prog = $('#progress'); prog.hidden = false; bar.style.width = '0%';
+  try {
+    const { PDFDocument } = await loadLib();
+    const out = await PDFDocument.create(); const n = state.files.length;
+    for (let i = 0; i < n; i++) {
+      const src = await PDFDocument.load(state.files[i].buf, { updateMetadata: false });
+      (await out.copyPages(src, src.getPageIndices())).forEach(p => out.addPage(p));
+      bar.style.width = Math.round(((i + 1) / n) * 95) + '%';
+      await new Promise(r => setTimeout(r)); // let the progress bar paint
+    }
+    state.result = await out.save({ useObjectStreams: true });
+    bar.style.width = '100%';
+    download(state.result);
+    if (!state.ent.active) writeUsed(readUsed() + 1);
+    renderStatus();
+    $('#done-text').replaceChildren(T.complete, Object.assign(el('small'), { textContent: fmt(T.detail, { n, p: out.getPageCount(), s: fmtSize(state.result.length) }) }));
+    $('#done').hidden = false;
+  } catch (e) {
+    showErrors([fmt(T.err.mergeFailed, { m: e.message || T.err.unknown })]);
+  } finally { state.busy = false; prog.hidden = true; render(); }
+}
+
+// Upgrade modal
+function openUpgrade() {
+  const grid = $('#plans'); grid.replaceChildren();
+  PLANS.forEach(p => {
+    const c = el('button', 'plan' + (p.best ? ' best' : '')); c.type = 'button';
+    if (p.best) c.append(el('span', 'badge', T.best));
+    c.append(el('strong', '', T.plans[p.id]), el('span', 'price', '$' + p.price.toFixed(2)),
+      el('span', 'per', p.days > 30 ? fmt(T.perMonth, { x: (p.price / (p.days / 30.4)).toFixed(2) }) : T.oneTime));
+    c.onclick = () => startCheckout(p.id);
+    grid.append(c);
+  });
+  $('#license-msg').textContent = '';
+  $('#upgrade').showModal();
+}
+
+function init() {
+  const dz = $('#drop'), input = $('#input');
+  input.onchange = () => { addFiles(input.files); input.value = ''; };
+  ['dragenter', 'dragover'].forEach(t => dz.addEventListener(t, e => { e.preventDefault(); dz.classList.add('over'); }));
+  ['dragleave', 'drop'].forEach(t => dz.addEventListener(t, e => { e.preventDefault(); dz.classList.remove('over'); }));
+  dz.addEventListener('drop', e => addFiles(e.dataTransfer.files));
+  dz.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); input.click(); } });
+
+  // Drag-to-reorder
+  const ul = $('#list'); let from = null;
+  ul.addEventListener('dragstart', e => { from = +e.target.closest('li')?.dataset.i; e.dataTransfer.effectAllowed = 'move'; });
+  ul.addEventListener('dragover', e => { if (from != null) e.preventDefault(); });
+  ul.addEventListener('drop', e => {
+    const li = e.target.closest('li'); e.preventDefault();
+    if (li && from != null && +li.dataset.i !== from) move(from, +li.dataset.i);
+    from = null;
+  });
+
+  $('#merge').onclick = merge;
+  $('#clear').onclick = () => { state.files = []; showErrors([]); reset(); };
+  $('#again').onclick = () => state.result && download(state.result);
+  $('#close').onclick = () => $('#upgrade').close();
+  $('#license-form').onsubmit = async e => {
+    e.preventDefault();
+    const r = await activateLicense($('#license').value).catch(() => ({ ok: false, error: 'verify' }));
+    if (r.ok) { state.ent = await getEntitlement(); renderStatus(); $('#upgrade').close(); }
+    else $('#license-msg').textContent = T.lic[r.error];
+  };
+  $('#status').onclick = () => !state.ent.active && openUpgrade();
+  renderStatus(); render();
+  getEntitlement().then(e => { state.ent = e; renderStatus(); }).catch(() => {});
+}
+init();
+
+</script>
+</body>
+</html>
